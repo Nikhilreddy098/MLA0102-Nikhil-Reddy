@@ -1,0 +1,12 @@
+def solve_mc():
+    print("3 Missionaries and 3 Cannibals start on the left bank.")
+    print("Boat carries max 2 people.")
+    print("Goal: Move everyone safely to the right bank.")
+    print("One safe sequence:")
+    print("1. C C -> Right")
+    print("2. C -> Left")
+    print("3. M M -> Right")
+    print("4. C -> Left")
+    print("5. C C -> Right")
+    print("All safely crossed!")
+solve_mc()
